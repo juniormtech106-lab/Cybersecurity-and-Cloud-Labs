@@ -16,5 +16,5 @@ This repository documents my hands-on practical labs, command-line notes, and pr
  ## 📂 Lab & Note Index
 *(Updated as I complete new modules)*
 * **Note 01:** Algorithmic Logic — Loops, Conditionals (`if/else`), & Wall-Following Rules *(In Progress)*
-* **Lab 02:** TryHackMe Pre Security & Linux Command Line Essentials *(Upcoming)*
+* **Lab 02:** TryHackMe Pre Security & Linux Command Line Essentials *(In Progress)*
 * **Lab 03:** AWS IAM & Cloud Security Basics *(Upcoming)*
